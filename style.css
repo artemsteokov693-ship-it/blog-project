@@ -1,0 +1,66 @@
+.logo {
+    height: 100px;
+}
+
+.header {
+    padding: 15px;
+    text-align: center;
+    background-color: rgb(48, 48, 255);
+    box-shadow: -1px 10px 19px -3px rgba(12,102,189,0.38);
+-webkit-box-shadow: -1px 10px 19px -3px rgba(12,102,189,0.38);
+-moz-box-shadow: -1px 10px 19px -3px rgba(12,102,189,0.38);
+}
+
+body {
+    background-color: lightgray;
+}
+
+.card {
+    background-color: white;
+    width: 500px;
+
+    padding: 15px;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card-img {
+    width: 100%;
+     border-radius: 10px;
+}
+
+.header {
+    margin-bottom: 50px;
+}
+
+.footer {
+    background-color: rgb(red, green, blue);
+    padding: 50px;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.social:hover {
+    background-color: yellow;
+    border-radius: 10px;
+}
+
+body {
+    font-family: "Oswald", sans-serif;
+}
